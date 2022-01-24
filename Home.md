@@ -1,0 +1,1 @@
+Welcome to the FUNCIONES-DE-LAS-ESTRUCTURAS wiki!
